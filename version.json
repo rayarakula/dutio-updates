@@ -3,8 +3,8 @@
   "versionName": "1.2",
   "notes": "•  Swipe the calendar to change the month\n•  Messages and notifications from RK\n•  Send feedback from the side menu",
   "message": {
-    "id": "alert-1",
-    "title": "Hello",
-    "text": "Write your message here."
+    "id": "alert-2",
+    "title": "hi",
+    "text": "loaders how r u."
   }
 }
