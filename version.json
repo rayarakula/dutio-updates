@@ -1,10 +1,5 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
-  "notes": "",
-  "message": {
-    "id": "2026-12-11-update-coming",
-    "title": "New update coming",
-    "text": "A new update is coming right now."
-  }
+  "versionCode": 3,
+  "versionName": "1.2",
+  "notes": "•  Swipe the calendar to change the month\n•  Messages and notifications from RK\n•  Send feedback from the side menu"
 }
