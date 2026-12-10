@@ -1,5 +1,10 @@
 {
   "versionCode": 3,
   "versionName": "1.2",
-  "notes": "•  Swipe the calendar to change the month\n•  Messages and notifications from RK\n•  Send feedback from the side menu"
+  "notes": "•  Swipe the calendar to change the month\n•  Messages and notifications from RK\n•  Send feedback from the side menu",
+  "message": {
+    "id": "msg-1",
+    "title": "Hello",
+    "text": "Write your message here."
+  }
 }
