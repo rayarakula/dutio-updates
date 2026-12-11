@@ -1,5 +1,5 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "notes": "•  Annual slip in the side menu, with PDF and Excel\n•  Company holidays: a duty pays double basic (no PF on the extra)\n•  Attendance: Yes is a duty, No is Leave\n•  Calendar shows duty and OT shift, such as A+C"
+  "versionCode": 8,
+  "versionName": "1.7",
+  "notes": "New crimson and lavender look with a matching dark theme. Icon-only bottom bar: Calendar, Attendance, Salary and Tonnage, with the Dutio logo in the middle. Settings moved to the side menu. Shift colours: A green, B blue, C red. Floating icon buttons for Save, PDF, Excel and Share, and every page scrolls fully."
 }
