@@ -1,5 +1,5 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "notes": "•  Settings: PF and Adjustments are now separate\n•  Medical every month, plus Bonus, LT, Canteen coupon, Ptax and Advance for each month\n•  Changing one month never changes earlier months"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "notes": "•  Calendar: OT shows its hours and shift, such as +4h C\n•  Salary: Basic and Gross pay show duties × rate per day\n•  PF: one percentage for all days"
 }
