@@ -1,5 +1,5 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "notes": "•  Calendar: OT shows its hours and shift, such as +4h C\n•  Salary: Basic and Gross pay show duties × rate per day\n•  PF: one percentage for all days"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "notes": "•  Annual slip in the side menu, with PDF and Excel\n•  Company holidays: a duty pays double basic (no PF on the extra)\n•  Attendance: Yes is a duty, No is Leave\n•  Calendar shows duty and OT shift, such as A+C"
 }
