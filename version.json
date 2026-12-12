@@ -1,5 +1,5 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "notes": "•  New crimson and lavender look, with a matching dark theme\n•  Icon-only bottom bar: Calendar, Attendance, Salary, Tonnage\n•  Settings moved to the side menu\n•  Shift colours: A green, B blue, C red\n•  Floating icon buttons for Save, PDF, Excel and Share"
+  "versionCode": 9,
+  "versionName": "1.8",
+  "notes": "•  Attendance: No now asks Leave or Rotation\n•  Rotation shows as R on the calendar and is counted in Salary, Annual slip, PDF and Excel\n•  Dutio opens faster\n•  Your feedback reaches RK instantly\n•  Crashes and errors are reported to RK automatically"
 }
